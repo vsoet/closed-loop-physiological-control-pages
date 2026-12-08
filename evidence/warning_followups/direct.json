@@ -1,0 +1,6112 @@
+{
+  "folds_virtual_days": {
+    "calibration": 27.0,
+    "test": 54.0,
+    "train": 36.0
+  },
+  "horizons": {
+    "15": {
+      "blackout_stress": {
+        "cgm_only": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 2,
+              "false_per_day": 0.11134307585247043,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 1,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 18,
+              "false_per_day": 1.0020876826722338,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 12,
+              "blackout_hits": 1,
+              "events": 16,
+              "false": 27,
+              "false_per_day": 1.5031315240083507,
+              "hits": 3,
+              "minutes": 25866,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.003866079022655223,
+            "alerts": 50,
+            "blackout_events": 13,
+            "blackout_hits": 1,
+            "brier": 0.0038193253165175432,
+            "events": 20,
+            "false": 47,
+            "false_per_day": 0.8721874275110183,
+            "hits": 3,
+            "mean_predicted_probability": 0.005270321991250298,
+            "median_lead_minutes": 9.0,
+            "minutes": 77598
+          },
+          "profiles": [
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 18,
+              "blackout_events": 1,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 18,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 8,
+              "blackout_events": 3,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 7,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                9
+              ],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 18,
+              "blackout_events": 9,
+              "blackout_hits": 1,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0
+              ],
+              "events": 12,
+              "false": 16,
+              "group": "child",
+              "hits": 2,
+              "lead_minutes": [
+                6,
+                9
+              ],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 4,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 4,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "cgm_plus_delivery": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 2,
+              "false_per_day": 0.11134307585247043,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 1,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 18,
+              "false_per_day": 1.0020876826722338,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 12,
+              "blackout_hits": 1,
+              "events": 16,
+              "false": 26,
+              "false_per_day": 1.4474599860821156,
+              "hits": 3,
+              "minutes": 25866,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.003866079022655223,
+            "alerts": 49,
+            "blackout_events": 13,
+            "blackout_hits": 1,
+            "brier": 0.0038173655112874643,
+            "events": 20,
+            "false": 46,
+            "false_per_day": 0.8536302482022733,
+            "hits": 3,
+            "mean_predicted_probability": 0.0052495544925933125,
+            "median_lead_minutes": 9.0,
+            "minutes": 77598
+          },
+          "profiles": [
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 18,
+              "blackout_events": 1,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 18,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 8,
+              "blackout_events": 3,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 7,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                9
+              ],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 18,
+              "blackout_events": 9,
+              "blackout_hits": 1,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0
+              ],
+              "events": 12,
+              "false": 16,
+              "group": "child",
+              "hits": 2,
+              "lead_minutes": [
+                9,
+                9
+              ],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 3,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 3,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "plus_minus_cgm": {
+          "blackout": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0,
+            "draws": 9857,
+            "events": 13
+          },
+          "overall": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0,
+            "draws": 9857,
+            "events": 20
+          }
+        },
+        "trend": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 1,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 10,
+              "false_per_day": 0.5567153792623522,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 12,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 13,
+              "false_per_day": 0.7237299930410578,
+              "hits": 1,
+              "minutes": 25866,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "alerts": 24,
+            "blackout_events": 13,
+            "blackout_hits": 0,
+            "events": 20,
+            "false": 23,
+            "false_per_day": 0.42681512410113664,
+            "hits": 1,
+            "median_lead_minutes": 9.0,
+            "minutes": 77598
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 10,
+              "blackout_events": 1,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 10,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 2,
+              "blackout_events": 3,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 2,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 10,
+              "blackout_events": 9,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 9,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                9
+              ],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 2,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 2,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "blackout_stress",
+              "profile": "child#010"
+            }
+          ]
+        }
+      },
+      "ordinary": {
+        "cgm_only": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 17,
+              "false_per_day": 0.9464161447459986,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 30,
+              "false_per_day": 1.6701461377870563,
+              "hits": 4,
+              "minutes": 25866,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.003866079022655223,
+            "alerts": 51,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "brier": 0.0037999873495133418,
+            "events": 20,
+            "false": 47,
+            "false_per_day": 0.8721874275110183,
+            "hits": 4,
+            "mean_predicted_probability": 0.005136163640440505,
+            "median_lead_minutes": 10.5,
+            "minutes": 77598
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 16,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 16,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 10,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 9,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                9
+              ],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 22,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 19,
+              "group": "child",
+              "hits": 3,
+              "lead_minutes": [
+                9,
+                12,
+                15
+              ],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 2,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 2,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "cgm_plus_delivery": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 17,
+              "false_per_day": 0.9464161447459986,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 30,
+              "false_per_day": 1.6701461377870563,
+              "hits": 4,
+              "minutes": 25866,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.003866079022655223,
+            "alerts": 51,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "brier": 0.003798015612045485,
+            "events": 20,
+            "false": 47,
+            "false_per_day": 0.8721874275110183,
+            "hits": 4,
+            "mean_predicted_probability": 0.005122010998938746,
+            "median_lead_minutes": 10.5,
+            "minutes": 77598
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 16,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 16,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 10,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 9,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                9
+              ],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 22,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 19,
+              "group": "child",
+              "hits": 3,
+              "lead_minutes": [
+                9,
+                12,
+                15
+              ],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 2,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 2,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "plus_minus_cgm": {
+          "blackout": {
+            "ci95": null,
+            "delta": null,
+            "events": 0
+          },
+          "overall": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0,
+            "draws": 9857,
+            "events": 20
+          }
+        },
+        "trend": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 9,
+              "false_per_day": 0.5010438413361169,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 16,
+              "false_per_day": 0.8907446068197634,
+              "hits": 3,
+              "minutes": 25866,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "alerts": 28,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "events": 20,
+            "false": 25,
+            "false_per_day": 0.4639294827186268,
+            "hits": 3,
+            "median_lead_minutes": 12.0,
+            "minutes": 77598
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 9,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 9,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 4,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 3,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                12
+              ],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 13,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 11,
+              "group": "child",
+              "hits": 2,
+              "lead_minutes": [
+                9,
+                12
+              ],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 2,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 2,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "ordinary",
+              "profile": "child#010"
+            }
+          ]
+        }
+      },
+      "random_gap": {
+        "cgm_only": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 17,
+              "false_per_day": 0.9464161447459986,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 30,
+              "false_per_day": 1.6701461377870563,
+              "hits": 4,
+              "minutes": 25866,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.003866079022655223,
+            "alerts": 51,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "brier": 0.0038000821852717677,
+            "events": 20,
+            "false": 47,
+            "false_per_day": 0.8721874275110183,
+            "hits": 4,
+            "mean_predicted_probability": 0.005145518032158334,
+            "median_lead_minutes": 10.5,
+            "minutes": 77598
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 16,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 16,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 10,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 9,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                9
+              ],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 22,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 19,
+              "group": "child",
+              "hits": 3,
+              "lead_minutes": [
+                9,
+                12,
+                15
+              ],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 2,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 2,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "cgm_plus_delivery": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 17,
+              "false_per_day": 0.9464161447459986,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 30,
+              "false_per_day": 1.6701461377870563,
+              "hits": 4,
+              "minutes": 25866,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.003866079022655223,
+            "alerts": 51,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "brier": 0.003798089024326161,
+            "events": 20,
+            "false": 47,
+            "false_per_day": 0.8721874275110183,
+            "hits": 4,
+            "mean_predicted_probability": 0.005131169500569376,
+            "median_lead_minutes": 10.5,
+            "minutes": 77598
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 16,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 16,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 10,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 9,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                9
+              ],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 22,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 19,
+              "group": "child",
+              "hits": 3,
+              "lead_minutes": [
+                9,
+                12,
+                15
+              ],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 2,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 2,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "plus_minus_cgm": {
+          "blackout": {
+            "ci95": null,
+            "delta": null,
+            "events": 0
+          },
+          "overall": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0,
+            "draws": 9857,
+            "events": 20
+          }
+        },
+        "trend": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 9,
+              "false_per_day": 0.5010438413361169,
+              "hits": 0,
+              "minutes": 25866,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 16,
+              "false_per_day": 0.8907446068197634,
+              "hits": 3,
+              "minutes": 25866,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "alerts": 28,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "events": 20,
+            "false": 25,
+            "false_per_day": 0.4639294827186268,
+            "hits": 3,
+            "median_lead_minutes": 12.0,
+            "minutes": 77598
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 9,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 9,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 4,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 3,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                12
+              ],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 13,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 11,
+              "group": "child",
+              "hits": 2,
+              "lead_minutes": [
+                9,
+                12
+              ],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 2,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 2,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8622,
+              "mode": "random_gap",
+              "profile": "child#010"
+            }
+          ]
+        }
+      }
+    },
+    "30": {
+      "blackout_stress": {
+        "cgm_only": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 6,
+              "false_per_day": 0.33461136284419657,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 2,
+              "blackout_hits": 1,
+              "events": 4,
+              "false": 21,
+              "false_per_day": 1.171139769954688,
+              "hits": 1,
+              "minutes": 25821,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 12,
+              "blackout_hits": 3,
+              "events": 16,
+              "false": 39,
+              "false_per_day": 2.1749738584872778,
+              "hits": 4,
+              "minutes": 25821,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.007745633399171217,
+            "alerts": 71,
+            "blackout_events": 14,
+            "blackout_hits": 4,
+            "brier": 0.007606020589784398,
+            "events": 20,
+            "false": 66,
+            "false_per_day": 1.2269083304287207,
+            "hits": 5,
+            "mean_predicted_probability": 0.011170254520632106,
+            "median_lead_minutes": 9.0,
+            "minutes": 77463
+          },
+          "profiles": [
+            {
+              "alerts": 3,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 3,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 2,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 2,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 3,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 3,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 19,
+              "blackout_events": 2,
+              "blackout_hits": 1,
+              "blackout_hits_mask": [
+                0,
+                1
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                1,
+                0
+              ],
+              "events": 4,
+              "false": 18,
+              "group": "adult",
+              "hits": 1,
+              "lead_minutes": [
+                27
+              ],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 10,
+              "blackout_events": 3,
+              "blackout_hits": 1,
+              "blackout_hits_mask": [
+                0,
+                0,
+                1
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 9,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                3
+              ],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 22,
+              "blackout_events": 9,
+              "blackout_hits": 2,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0
+              ],
+              "events": 12,
+              "false": 19,
+              "group": "child",
+              "hits": 3,
+              "lead_minutes": [
+                6,
+                9,
+                12
+              ],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 11,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 11,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "cgm_plus_delivery": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 2,
+              "false_per_day": 0.11153712094806553,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 2,
+              "blackout_hits": 1,
+              "events": 4,
+              "false": 15,
+              "false_per_day": 0.8365284071104915,
+              "hits": 1,
+              "minutes": 25821,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 12,
+              "blackout_hits": 2,
+              "events": 16,
+              "false": 29,
+              "false_per_day": 1.6172882537469502,
+              "hits": 3,
+              "minutes": 25821,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.007745633399171217,
+            "alerts": 50,
+            "blackout_events": 14,
+            "blackout_hits": 3,
+            "brier": 0.007595731669124967,
+            "events": 20,
+            "false": 46,
+            "false_per_day": 0.8551179272685023,
+            "hits": 4,
+            "mean_predicted_probability": 0.011118662773690254,
+            "median_lead_minutes": 7.5,
+            "minutes": 77463
+          },
+          "profiles": [
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 15,
+              "blackout_events": 2,
+              "blackout_hits": 1,
+              "blackout_hits_mask": [
+                0,
+                1
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                1,
+                0
+              ],
+              "events": 4,
+              "false": 14,
+              "group": "adult",
+              "hits": 1,
+              "lead_minutes": [
+                18
+              ],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 7,
+              "blackout_events": 3,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 7,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 18,
+              "blackout_events": 9,
+              "blackout_hits": 2,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0
+              ],
+              "events": 12,
+              "false": 15,
+              "group": "child",
+              "hits": 3,
+              "lead_minutes": [
+                6,
+                6,
+                9
+              ],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 7,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 7,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "plus_minus_cgm": {
+          "blackout": {
+            "ci95": [
+              -0.3333333333333333,
+              0.0
+            ],
+            "delta": -0.07142857142857142,
+            "draws": 9857,
+            "events": 14
+          },
+          "overall": {
+            "ci95": [
+              -0.25,
+              0.0
+            ],
+            "delta": -0.05,
+            "draws": 9857,
+            "events": 20
+          }
+        },
+        "trend": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 2,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 11,
+              "false_per_day": 0.6134541652143604,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 12,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 15,
+              "false_per_day": 0.8365284071104915,
+              "hits": 2,
+              "minutes": 25821,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "alerts": 28,
+            "blackout_events": 14,
+            "blackout_hits": 0,
+            "events": 20,
+            "false": 26,
+            "false_per_day": 0.48332752410828395,
+            "hits": 2,
+            "median_lead_minutes": 13.5,
+            "minutes": 77463
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 11,
+              "blackout_events": 2,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 11,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 3,
+              "blackout_events": 3,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 3,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 11,
+              "blackout_events": 9,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0
+              ],
+              "events": 12,
+              "false": 9,
+              "group": "child",
+              "hits": 2,
+              "lead_minutes": [
+                9,
+                18
+              ],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 3,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 3,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "blackout_stress",
+              "profile": "child#010"
+            }
+          ]
+        }
+      },
+      "ordinary": {
+        "cgm_only": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 11,
+              "false_per_day": 0.6134541652143604,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 19,
+              "false_per_day": 1.0596026490066226,
+              "hits": 5,
+              "minutes": 25821,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.007745633399171217,
+            "alerts": 35,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "brier": 0.007494216596256795,
+            "events": 20,
+            "false": 30,
+            "false_per_day": 0.5576856047403277,
+            "hits": 5,
+            "mean_predicted_probability": 0.009917770066216951,
+            "median_lead_minutes": 9.0,
+            "minutes": 77463
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 11,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 11,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 6,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 5,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                9
+              ],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 16,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 12,
+              "group": "child",
+              "hits": 4,
+              "lead_minutes": [
+                6,
+                9,
+                15,
+                21
+              ],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 2,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 2,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "cgm_plus_delivery": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 5,
+              "false_per_day": 0.27884280237016384,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 13,
+              "false_per_day": 0.7249912861624259,
+              "hits": 4,
+              "minutes": 25821,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.007745633399171217,
+            "alerts": 22,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "brier": 0.007485846679711674,
+            "events": 20,
+            "false": 18,
+            "false_per_day": 0.33461136284419657,
+            "hits": 4,
+            "mean_predicted_probability": 0.009872822147157468,
+            "median_lead_minutes": 7.5,
+            "minutes": 77463
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 5,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 5,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 4,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 3,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                6
+              ],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 12,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 9,
+              "group": "child",
+              "hits": 3,
+              "lead_minutes": [
+                6,
+                9,
+                15
+              ],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "plus_minus_cgm": {
+          "blackout": {
+            "ci95": null,
+            "delta": null,
+            "events": 0
+          },
+          "overall": {
+            "ci95": [
+              -0.08333333333333333,
+              0.0
+            ],
+            "delta": -0.05,
+            "draws": 9857,
+            "events": 20
+          }
+        },
+        "trend": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 2,
+              "false_per_day": 0.11153712094806553,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 15,
+              "false_per_day": 0.8365284071104915,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 21,
+              "false_per_day": 1.171139769954688,
+              "hits": 6,
+              "minutes": 25821,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "alerts": 44,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "events": 20,
+            "false": 38,
+            "false_per_day": 0.7064017660044151,
+            "hits": 6,
+            "median_lead_minutes": 15.0,
+            "minutes": 77463
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 14,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 14,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 5,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 4,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                12
+              ],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 19,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0,
+                1,
+                0
+              ],
+              "events": 12,
+              "false": 14,
+              "group": "child",
+              "hits": 5,
+              "lead_minutes": [
+                9,
+                12,
+                18,
+                18,
+                27
+              ],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 3,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 3,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "ordinary",
+              "profile": "child#010"
+            }
+          ]
+        }
+      },
+      "random_gap": {
+        "cgm_only": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 1,
+              "false_per_day": 0.055768560474032766,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 11,
+              "false_per_day": 0.6134541652143604,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 19,
+              "false_per_day": 1.0596026490066226,
+              "hits": 5,
+              "minutes": 25821,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.007745633399171217,
+            "alerts": 36,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "brier": 0.0074966407058121125,
+            "events": 20,
+            "false": 31,
+            "false_per_day": 0.5762751248983385,
+            "hits": 5,
+            "mean_predicted_probability": 0.009977550187165783,
+            "median_lead_minutes": 9.0,
+            "minutes": 77463
+          },
+          "profiles": [
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 11,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 11,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 6,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 5,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                9
+              ],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 16,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 12,
+              "group": "child",
+              "hits": 4,
+              "lead_minutes": [
+                6,
+                9,
+                15,
+                21
+              ],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 2,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 2,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "cgm_plus_delivery": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 1,
+              "false_per_day": 0.055768560474032766,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 5,
+              "false_per_day": 0.27884280237016384,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 13,
+              "false_per_day": 0.7249912861624259,
+              "hits": 4,
+              "minutes": 25821,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.007745633399171217,
+            "alerts": 23,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "brier": 0.007488316072631882,
+            "events": 20,
+            "false": 19,
+            "false_per_day": 0.35320088300220753,
+            "hits": 4,
+            "mean_predicted_probability": 0.00993865539838366,
+            "median_lead_minutes": 7.5,
+            "minutes": 77463
+          },
+          "profiles": [
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 5,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 5,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 4,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 3,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                6
+              ],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 12,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 9,
+              "group": "child",
+              "hits": 3,
+              "lead_minutes": [
+                6,
+                9,
+                15
+              ],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "plus_minus_cgm": {
+          "blackout": {
+            "ci95": null,
+            "delta": null,
+            "events": 0
+          },
+          "overall": {
+            "ci95": [
+              -0.08333333333333333,
+              0.0
+            ],
+            "delta": -0.05,
+            "draws": 9857,
+            "events": 20
+          }
+        },
+        "trend": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 2,
+              "false_per_day": 0.11153712094806553,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 15,
+              "false_per_day": 0.8365284071104915,
+              "hits": 0,
+              "minutes": 25821,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 21,
+              "false_per_day": 1.171139769954688,
+              "hits": 6,
+              "minutes": 25821,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "alerts": 44,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "events": 20,
+            "false": 38,
+            "false_per_day": 0.7064017660044151,
+            "hits": 6,
+            "median_lead_minutes": 15.0,
+            "minutes": 77463
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 14,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 14,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 5,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 4,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                12
+              ],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 19,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0,
+                1,
+                0
+              ],
+              "events": 12,
+              "false": 14,
+              "group": "child",
+              "hits": 5,
+              "lead_minutes": [
+                9,
+                12,
+                18,
+                18,
+                27
+              ],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 3,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 3,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8607,
+              "mode": "random_gap",
+              "profile": "child#010"
+            }
+          ]
+        }
+      }
+    },
+    "45": {
+      "blackout_stress": {
+        "cgm_only": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 4,
+              "false_per_day": 0.22346368715083798,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 4,
+              "blackout_hits": 1,
+              "events": 4,
+              "false": 10,
+              "false_per_day": 0.5586592178770949,
+              "hits": 1,
+              "minutes": 25776,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 15,
+              "blackout_hits": 1,
+              "events": 16,
+              "false": 19,
+              "false_per_day": 1.0614525139664805,
+              "hits": 1,
+              "minutes": 25776,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.011638733705772812,
+            "alerts": 35,
+            "blackout_events": 19,
+            "blackout_hits": 2,
+            "brier": 0.01157213541721085,
+            "events": 20,
+            "false": 33,
+            "false_per_day": 0.6145251396648045,
+            "hits": 2,
+            "mean_predicted_probability": 0.018234165394924926,
+            "median_lead_minutes": 10.5,
+            "minutes": 77328
+          },
+          "profiles": [
+            {
+              "alerts": 2,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 2,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 3,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 3,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 8,
+              "blackout_events": 4,
+              "blackout_hits": 1,
+              "blackout_hits_mask": [
+                0,
+                0,
+                1,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                1,
+                0
+              ],
+              "events": 4,
+              "false": 7,
+              "group": "adult",
+              "hits": 1,
+              "lead_minutes": [
+                18
+              ],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 3,
+              "blackout_events": 3,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 3,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 10,
+              "blackout_events": 12,
+              "blackout_hits": 1,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 9,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                3
+              ],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 7,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 7,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "cgm_plus_delivery": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 2,
+              "false_per_day": 0.11173184357541899,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 4,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 9,
+              "false_per_day": 0.5027932960893855,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 15,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 20,
+              "false_per_day": 1.1173184357541899,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.011638733705772812,
+            "alerts": 31,
+            "blackout_events": 19,
+            "blackout_hits": 0,
+            "brier": 0.011525297861205598,
+            "events": 20,
+            "false": 31,
+            "false_per_day": 0.5772811918063314,
+            "hits": 0,
+            "mean_predicted_probability": 0.018031150735685134,
+            "median_lead_minutes": null,
+            "minutes": 77328
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 8,
+              "blackout_events": 4,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 8,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 5,
+              "blackout_events": 3,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 5,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 9,
+              "blackout_events": 12,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 9,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 6,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 6,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "plus_minus_cgm": {
+          "blackout": {
+            "ci95": [
+              -0.25,
+              0.0
+            ],
+            "delta": -0.10526315789473684,
+            "draws": 9857,
+            "events": 19
+          },
+          "overall": {
+            "ci95": [
+              -0.25,
+              0.0
+            ],
+            "delta": -0.1,
+            "draws": 9857,
+            "events": 20
+          }
+        },
+        "trend": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 4,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 11,
+              "false_per_day": 0.6145251396648045,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 15,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 16,
+              "false_per_day": 0.8938547486033519,
+              "hits": 2,
+              "minutes": 25776,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "alerts": 29,
+            "blackout_events": 19,
+            "blackout_hits": 0,
+            "events": 20,
+            "false": 27,
+            "false_per_day": 0.5027932960893855,
+            "hits": 2,
+            "median_lead_minutes": 13.5,
+            "minutes": 77328
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 11,
+              "blackout_events": 4,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 11,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 4,
+              "blackout_events": 3,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 4,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 11,
+              "blackout_events": 12,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0
+              ],
+              "events": 12,
+              "false": 9,
+              "group": "child",
+              "hits": 2,
+              "lead_minutes": [
+                9,
+                18
+              ],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 3,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 3,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "blackout_stress",
+              "profile": "child#010"
+            }
+          ]
+        }
+      },
+      "ordinary": {
+        "cgm_only": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 2,
+              "false_per_day": 0.11173184357541899,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.011638733705772812,
+            "alerts": 2,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "brier": 0.011146637761852532,
+            "events": 20,
+            "false": 2,
+            "false_per_day": 0.037243947858473,
+            "hits": 0,
+            "mean_predicted_probability": 0.014926129834774931,
+            "median_lead_minutes": null,
+            "minutes": 77328
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 1,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 1,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "cgm_plus_delivery": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 1,
+              "false_per_day": 0.055865921787709494,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 1,
+              "false_per_day": 0.055865921787709494,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.011638733705772812,
+            "alerts": 2,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "brier": 0.011130896839901497,
+            "events": 20,
+            "false": 2,
+            "false_per_day": 0.037243947858473,
+            "hits": 0,
+            "mean_predicted_probability": 0.014829680949202895,
+            "median_lead_minutes": null,
+            "minutes": 77328
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 1,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 0,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 1,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "plus_minus_cgm": {
+          "blackout": {
+            "ci95": null,
+            "delta": null,
+            "events": 0
+          },
+          "overall": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0,
+            "draws": 9857,
+            "events": 20
+          }
+        },
+        "trend": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 2,
+              "false_per_day": 0.11173184357541899,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 15,
+              "false_per_day": 0.8379888268156425,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 22,
+              "false_per_day": 1.229050279329609,
+              "hits": 6,
+              "minutes": 25776,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "alerts": 45,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "events": 20,
+            "false": 39,
+            "false_per_day": 0.7262569832402235,
+            "hits": 6,
+            "median_lead_minutes": 15.0,
+            "minutes": 77328
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 14,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 14,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 6,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 5,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                12
+              ],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 19,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0,
+                1,
+                0
+              ],
+              "events": 12,
+              "false": 14,
+              "group": "child",
+              "hits": 5,
+              "lead_minutes": [
+                9,
+                12,
+                18,
+                18,
+                27
+              ],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 3,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 3,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "ordinary",
+              "profile": "child#010"
+            }
+          ]
+        }
+      },
+      "random_gap": {
+        "cgm_only": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 1,
+              "false_per_day": 0.055865921787709494,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 0,
+              "false_per_day": 0.0,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 2,
+              "false_per_day": 0.11173184357541899,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.011638733705772812,
+            "alerts": 3,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "brier": 0.011161952464718638,
+            "events": 20,
+            "false": 3,
+            "false_per_day": 0.055865921787709494,
+            "hits": 0,
+            "mean_predicted_probability": 0.015074054257152797,
+            "median_lead_minutes": null,
+            "minutes": 77328
+          },
+          "profiles": [
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 1,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 1,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "cgm_plus_delivery": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 1,
+              "false_per_day": 0.055865921787709494,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 1,
+              "false_per_day": 0.055865921787709494,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 1,
+              "false_per_day": 0.055865921787709494,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "actual_probability": 0.011638733705772812,
+            "alerts": 3,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "brier": 0.011145921700144968,
+            "events": 20,
+            "false": 3,
+            "false_per_day": 0.055865921787709494,
+            "hits": 0,
+            "mean_predicted_probability": 0.01499422469411309,
+            "median_lead_minutes": null,
+            "minutes": 77328
+          },
+          "profiles": [
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 1,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 0,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 12,
+              "false": 1,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "child#010"
+            }
+          ]
+        },
+        "plus_minus_cgm": {
+          "blackout": {
+            "ci95": null,
+            "delta": null,
+            "events": 0
+          },
+          "overall": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0,
+            "draws": 9857,
+            "events": 20
+          }
+        },
+        "trend": {
+          "by_age": {
+            "adolescent": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 0,
+              "false": 2,
+              "false_per_day": 0.11173184357541899,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 0
+            },
+            "adult": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 4,
+              "false": 15,
+              "false_per_day": 0.8379888268156425,
+              "hits": 0,
+              "minutes": 25776,
+              "profiles_with_lows": 1
+            },
+            "child": {
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "events": 16,
+              "false": 22,
+              "false_per_day": 1.229050279329609,
+              "hits": 6,
+              "minutes": 25776,
+              "profiles_with_lows": 2
+            }
+          },
+          "overall": {
+            "alerts": 45,
+            "blackout_events": 0,
+            "blackout_hits": 0,
+            "events": 20,
+            "false": 39,
+            "false_per_day": 0.7262569832402235,
+            "hits": 6,
+            "median_lead_minutes": 15.0,
+            "minutes": 77328
+          },
+          "profiles": [
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adolescent#002"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adolescent#009"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adolescent",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adolescent#010"
+            },
+            {
+              "alerts": 1,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 1,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adult#002"
+            },
+            {
+              "alerts": 14,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "events": 4,
+              "false": 14,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adult#009"
+            },
+            {
+              "alerts": 0,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 0,
+              "group": "adult",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "adult#010"
+            },
+            {
+              "alerts": 6,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "events": 4,
+              "false": 5,
+              "group": "child",
+              "hits": 1,
+              "lead_minutes": [
+                12
+              ],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "child#002"
+            },
+            {
+              "alerts": 19,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0,
+                1,
+                0
+              ],
+              "events": 12,
+              "false": 14,
+              "group": "child",
+              "hits": 5,
+              "lead_minutes": [
+                9,
+                12,
+                18,
+                18,
+                27
+              ],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "child#009"
+            },
+            {
+              "alerts": 3,
+              "blackout_events": 0,
+              "blackout_hits": 0,
+              "blackout_hits_mask": [],
+              "event_hits_mask": [],
+              "events": 0,
+              "false": 3,
+              "group": "child",
+              "hits": 0,
+              "lead_minutes": [],
+              "minutes": 8592,
+              "mode": "random_gap",
+              "profile": "child#010"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "primary_horizon": 30,
+  "profiles_by_fold": {
+    "calibration": [
+      "adolescent#005",
+      "adolescent#006",
+      "adolescent#008",
+      "adult#005",
+      "adult#006",
+      "adult#008",
+      "child#005",
+      "child#006",
+      "child#008"
+    ],
+    "test": [
+      "adolescent#002",
+      "adolescent#009",
+      "adolescent#010",
+      "adult#002",
+      "adult#009",
+      "adult#010",
+      "child#002",
+      "child#009",
+      "child#010"
+    ],
+    "train": [
+      "adolescent#001",
+      "adolescent#003",
+      "adolescent#004",
+      "adolescent#007",
+      "adult#001",
+      "adult#003",
+      "adult#004",
+      "adult#007",
+      "child#001",
+      "child#003",
+      "child#004",
+      "child#007"
+    ]
+  },
+  "scope": "fresh virtual offline warning replays; no dosing, model never controls plant",
+  "terminal": {}
+}
