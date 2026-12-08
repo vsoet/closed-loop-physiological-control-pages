@@ -22,13 +22,14 @@ footer{border-top:1px solid var(--edge);padding-top:15px;color:var(--dim);font-s
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head>
 <body><main>
-<nav aria-label="Sections"><a href="delivery-aware.html">Delivery-aware update</a><a href="#results">Results</a><a href="#verification">Verification</a><a href="#downloads">Downloads</a></nav>
+<nav aria-label="Sections"><a href="three-arm.html">Three-arm study</a><a href="delivery-aware.html">Delivery-aware update</a><a href="#results">Results</a><a href="#verification">Verification</a><a href="#downloads">Downloads</a></nav>
 <header><div class="eyebrow">Offline simulation research · December 2026</div>
 <h1>Closed-Loop Physiological Control</h1>
 <p>Can a glucose-only warning model anticipate virtual low events reliably enough to justify a controller comparison? The study found a useful numerical control fixture, but the warning evidence did not clear the integration gates.</p>
-<div class="banner"><strong>Research only.</strong> No raw human records, dosing recommendations, device connections, or clinical safety claim. The warning model was <strong>not</strong> connected to a physiological controller.</div>
+<div class="banner"><strong>Research only.</strong> No raw human records, dosing recommendations, device connections, or clinical safety claim. The tested warning model was <strong>not</strong> connected to a physiological controller. The separate exploratory comparison does not change the failed warning gate.</div>
 <div class="actions"><a class="main" href="research-dossier.pdf">Research dossier (PDF)</a><a href="replay.html">Interactive trace replay</a><a href="reproducibility.zip">Reproducibility bundle (ZIP)</a></div>
-<p><strong>New:</strong> <a href="delivery-aware.html">Delivery-aware results and adult retrospective evidence</a> · <a href="virtual-patients.html">Virtual patient explorer</a>.</p></header>
+<p><strong>New:</strong> <a href="delivery-aware.html">Delivery-aware results and adult retrospective evidence</a> · <a href="virtual-patients.html">Virtual patient explorer</a>.</p>
+<p><strong>New study:</strong> <a href="three-arm.html">Three-arm virtual comparison</a>. Across 420 days per arm, the delivery-aware controller reduced lows versus nominal MPC but increased time above range.</p></header>
 <section id="results"><div class="eyebrow">01 / Outcome</div><h2>What the tests showed</h2>
 <div class="grid">
 <div class="card"><div class="metric">420 virtual days</div><p>All 30 profiles completed the 14-day announced-meal reference. Mean time in range was 85.3%; that average concealed 19.3% time below 70 mg/dL in the virtual child group.</p><a href="evidence/announced_reference_summary.json">Reference data</a></div>
