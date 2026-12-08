@@ -1,0 +1,102 @@
+{
+  "adolescent": {
+    "attempted_profiles": 10,
+    "completed_profile_cgm": {
+      "cv_pct": {
+        "mean": 22.8181,
+        "median": 23.76
+      },
+      "tbr_lt54_pct": {
+        "mean": 0.0461,
+        "median": 0.0
+      },
+      "tbr_lt70_pct": {
+        "mean": 0.4866,
+        "median": 0.1042
+      },
+      "tir_70_180_pct": {
+        "mean": 87.9688,
+        "median": 91.1533
+      }
+    },
+    "completed_profiles": 10,
+    "recorded_virtual_days": 140.0,
+    "requested_virtual_days": 140.0,
+    "stop_reasons": {}
+  },
+  "adult": {
+    "attempted_profiles": 10,
+    "completed_profile_cgm": {
+      "cv_pct": {
+        "mean": 18.7513,
+        "median": 17.9624
+      },
+      "tbr_lt54_pct": {
+        "mean": 0.4018,
+        "median": 0.0
+      },
+      "tbr_lt70_pct": {
+        "mean": 1.3929,
+        "median": 0.0595
+      },
+      "tir_70_180_pct": {
+        "mean": 96.3259,
+        "median": 98.3333
+      }
+    },
+    "completed_profiles": 10,
+    "recorded_virtual_days": 140.0,
+    "requested_virtual_days": 140.0,
+    "stop_reasons": {}
+  },
+  "all": {
+    "attempted_profiles": 30,
+    "completed_profile_cgm": {
+      "cv_pct": {
+        "mean": 25.5146,
+        "median": 23.5658
+      },
+      "tbr_lt54_pct": {
+        "mean": 2.5784,
+        "median": 0.0521
+      },
+      "tbr_lt70_pct": {
+        "mean": 7.0645,
+        "median": 0.2455
+      },
+      "tir_70_180_pct": {
+        "mean": 85.2723,
+        "median": 91.9122
+      }
+    },
+    "completed_profiles": 30,
+    "recorded_virtual_days": 420.0,
+    "requested_virtual_days": 420.0,
+    "stop_reasons": {}
+  },
+  "child": {
+    "attempted_profiles": 10,
+    "completed_profile_cgm": {
+      "cv_pct": {
+        "mean": 34.9745,
+        "median": 34.9599
+      },
+      "tbr_lt54_pct": {
+        "mean": 7.2872,
+        "median": 1.7188
+      },
+      "tbr_lt70_pct": {
+        "mean": 19.314,
+        "median": 14.0327
+      },
+      "tir_70_180_pct": {
+        "mean": 71.5223,
+        "median": 76.6071
+      }
+    },
+    "completed_profiles": 10,
+    "recorded_virtual_days": 140.0,
+    "requested_virtual_days": 140.0,
+    "stop_reasons": {}
+  }
+}

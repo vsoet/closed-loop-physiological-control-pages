@@ -1,0 +1,334 @@
+{
+  "advance_for_further_offline_evaluation": false,
+  "all": {
+    "low_points": 0,
+    "low_profiles": 0,
+    "mae": {
+      "flat": 17.92224495923536,
+      "ridge": 15.07992549340802,
+      "trend": 17.14255042480294
+    },
+    "missed_low_fraction": {
+      "flat": null,
+      "ridge": null,
+      "trend": null
+    },
+    "points": 4104
+  },
+  "attempted_scenario_pairs": 27,
+  "blackout_stale": {
+    "low_points": 0,
+    "low_profiles": 0,
+    "mae": {
+      "flat": 31.185841663027393,
+      "ridge": 23.890936513214026,
+      "trend": 36.65607879233128
+    },
+    "missed_low_fraction": {
+      "flat": null,
+      "ridge": null,
+      "trend": null
+    },
+    "points": 157
+  },
+  "by_age_group": {
+    "adolescent": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 18.267795731720938,
+        "ridge": 15.153407760066951,
+        "trend": 15.925908599320069
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 1368
+    },
+    "adult": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 12.515466132538634,
+        "ridge": 11.791560784738689,
+        "trend": 14.69707834286814
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 1368
+    },
+    "child": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 22.983473013446513,
+        "ridge": 18.294807935418422,
+        "trend": 20.804664332220618
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 1368
+    }
+  },
+  "by_condition": {
+    "blackout": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 24.976390011392365,
+        "ridge": 17.95048789005785,
+        "trend": 19.60765993659937
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 1026
+    },
+    "clean": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 8.42550002315491,
+        "ridge": 9.620351431974473,
+        "trend": 12.63435913172559
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 1026
+    },
+    "drift": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 13.878667441067142,
+        "ridge": 15.422091757369078,
+        "trend": 18.626216093905008
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 1026
+    },
+    "meal": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 24.40842236132703,
+        "ridge": 17.326770894230684,
+        "trend": 17.701966536981804
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 1026
+    }
+  },
+  "by_profile": {
+    "adolescent#007": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 23.313103660600003,
+        "ridge": 19.24263630084632,
+        "trend": 20.085789889156345
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 456
+    },
+    "adolescent#008": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 17.92239292758935,
+        "ridge": 13.374930282491317,
+        "trend": 12.97132461626568
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 456
+    },
+    "adolescent#010": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 13.567890606973455,
+        "ridge": 12.84265669686321,
+        "trend": 14.72061129253818
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 456
+    },
+    "adult#007": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 16.340822568832273,
+        "ridge": 14.829231708461137,
+        "trend": 17.032225047773114
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 456
+    },
+    "adult#008": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 9.743936278727418,
+        "ridge": 8.445036820423626,
+        "trend": 11.749804949975434
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 456
+    },
+    "adult#010": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 11.46163955005622,
+        "ridge": 12.100413825331305,
+        "trend": 15.309205030855868
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 456
+    },
+    "child#007": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 9.378353409561788,
+        "ridge": 10.70778842267446,
+        "trend": 13.336791238369743
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 456
+    },
+    "child#008": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 34.33689827778083,
+        "ridge": 25.510387813319028,
+        "trend": 26.82589861279795
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 456
+    },
+    "child#010": {
+      "low_points": 0,
+      "low_profiles": 0,
+      "mae": {
+        "flat": 25.23516735299691,
+        "ridge": 18.666247570261792,
+        "trend": 22.25130314549417
+      },
+      "missed_low_fraction": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "points": 456
+    }
+  },
+  "gates": {
+    "age_and_stale_robustness": true,
+    "all_virtual_pairs_completed": false,
+    "improvement": true,
+    "low_coverage": false,
+    "missed_low_screen": false,
+    "paired_intervals": true
+  },
+  "model_sha256": "8b42cb317fc385da574ba3447298a6b35498e2a95da1080f31dd45c85e762bba",
+  "paired_mae_difference": {
+    "flat": {
+      "interval": [
+        -4.395449933889813,
+        -0.9174963922489278
+      ],
+      "point": -2.8423194658273356
+    },
+    "trend": {
+      "interval": [
+        -2.568303268912039,
+        -1.5481700084309098
+      ],
+      "point": -2.06262493139492
+    }
+  },
+  "primary_target": "noise-free simulator sensor-compartment glucose",
+  "profile_weighted_mae": {
+    "flat": 17.922244959235357,
+    "ridge": 15.079925493408021,
+    "trend": 17.14255042480294
+  },
+  "scope": "simulator-only; not a controller or clinical safety claim",
+  "simglucose": "0.2.11",
+  "simulator_early_stops": [
+    {
+      "profile": "child#008",
+      "rep": 0,
+      "terminal_hidden_glucose": 602.9158466003597,
+      "terminal_min": 150,
+      "virtual_meal": true
+    }
+  ],
+  "stopped_scenario_pairs": 1,
+  "test_profiles": [
+    "adolescent#007",
+    "adolescent#008",
+    "adolescent#010",
+    "adult#007",
+    "adult#008",
+    "adult#010",
+    "child#007",
+    "child#008",
+    "child#010"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "forecast_points": 1096,
+  "mean_trace_mae": {
+    "all": {
+      "meal_only": 16.0777,
+      "nuisance_aware": 14.8071,
+      "persistence": 12.0507
+    },
+    "drift": {
+      "meal_only": 11.1243,
+      "nuisance_aware": 9.9223,
+      "persistence": 8.691
+    },
+    "meal": {
+      "meal_only": 21.031,
+      "nuisance_aware": 19.6918,
+      "persistence": 15.4105
+    }
+  },
+  "pairs": 18,
+  "per_profile_mae": {
+    "adolescent#004": {
+      "meal_only": 16.9081,
+      "nuisance_aware": 13.7761,
+      "persistence": 10.8796
+    },
+    "adolescent#009": {
+      "meal_only": 12.9144,
+      "nuisance_aware": 13.4253,
+      "persistence": 11.5121
+    },
+    "adult#004": {
+      "meal_only": 15.2295,
+      "nuisance_aware": 14.9959,
+      "persistence": 11.2962
+    },
+    "adult#009": {
+      "meal_only": 14.118,
+      "nuisance_aware": 10.6351,
+      "persistence": 10.5327
+    },
+    "child#004": {
+      "meal_only": 23.8488,
+      "nuisance_aware": 22.369,
+      "persistence": 16.2542
+    },
+    "child#009": {
+      "meal_only": 13.4471,
+      "nuisance_aware": 13.641,
+      "persistence": 11.8296
+    }
+  },
+  "profiles": 6,
+  "scope": "exploratory virtual plant transfer, six profiles, no model fitting or control efficacy claim",
+  "simulator": "0.2.11"
+}

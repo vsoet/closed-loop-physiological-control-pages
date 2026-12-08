@@ -1,0 +1,119 @@
+{
+  "advance_to_MPC": false,
+  "alias_is_intentional_nonidentifiability": true,
+  "arms": {
+    "meal_only": {
+      "strata": {
+        "alias": {
+          "early_meal_alarms": 0,
+          "false_alarms": 0,
+          "hits_by_20": 0,
+          "hits_by_45": 0,
+          "median_delay_detected_min": null,
+          "n_pairs": 60
+        },
+        "all": {
+          "early_meal_alarms": 0,
+          "false_alarms": 0,
+          "hits_by_20": 0,
+          "hits_by_45": 0,
+          "median_delay_detected_min": null,
+          "n_pairs": 300
+        },
+        "blackout": {
+          "early_meal_alarms": 0,
+          "false_alarms": 0,
+          "hits_by_20": 0,
+          "hits_by_45": 0,
+          "median_delay_detected_min": null,
+          "n_pairs": 60
+        },
+        "drift": {
+          "early_meal_alarms": 0,
+          "false_alarms": 0,
+          "hits_by_20": 0,
+          "hits_by_45": 0,
+          "median_delay_detected_min": null,
+          "n_pairs": 60
+        },
+        "sensitivity": {
+          "early_meal_alarms": 0,
+          "false_alarms": 0,
+          "hits_by_20": 0,
+          "hits_by_45": 0,
+          "median_delay_detected_min": null,
+          "n_pairs": 60
+        },
+        "step": {
+          "early_meal_alarms": 0,
+          "false_alarms": 0,
+          "hits_by_20": 0,
+          "hits_by_45": 0,
+          "median_delay_detected_min": null,
+          "n_pairs": 60
+        }
+      },
+      "threshold": 1.01
+    },
+    "nuisance_aware": {
+      "strata": {
+        "alias": {
+          "early_meal_alarms": 0,
+          "false_alarms": 0,
+          "hits_by_20": 0,
+          "hits_by_45": 0,
+          "median_delay_detected_min": null,
+          "n_pairs": 60
+        },
+        "all": {
+          "early_meal_alarms": 0,
+          "false_alarms": 0,
+          "hits_by_20": 0,
+          "hits_by_45": 0,
+          "median_delay_detected_min": null,
+          "n_pairs": 300
+        },
+        "blackout": {
+          "early_meal_alarms": 0,
+          "false_alarms": 0,
+          "hits_by_20": 0,
+          "hits_by_45": 0,
+          "median_delay_detected_min": null,
+          "n_pairs": 60
+        },
+        "drift": {
+          "early_meal_alarms": 0,
+          "false_alarms": 0,
+          "hits_by_20": 0,
+          "hits_by_45": 0,
+          "median_delay_detected_min": null,
+          "n_pairs": 60
+        },
+        "sensitivity": {
+          "early_meal_alarms": 0,
+          "false_alarms": 0,
+          "hits_by_20": 0,
+          "hits_by_45": 0,
+          "median_delay_detected_min": null,
+          "n_pairs": 60
+        },
+        "step": {
+          "early_meal_alarms": 0,
+          "false_alarms": 0,
+          "hits_by_20": 0,
+          "hits_by_45": 0,
+          "median_delay_detected_min": null,
+          "n_pairs": 60
+        }
+      },
+      "threshold": 1.01
+    }
+  },
+  "candidate_gate_by_stratum": {
+    "blackout": false,
+    "drift": false,
+    "sensitivity": false,
+    "step": false
+  },
+  "scope": "normalized offline synthetic observations; no clinical or control claims"
+}

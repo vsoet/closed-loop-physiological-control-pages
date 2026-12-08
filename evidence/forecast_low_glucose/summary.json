@@ -1,0 +1,111 @@
+{
+  "advance_to_further_offline_validation": false,
+  "attempted_virtual_traces": 30,
+  "completed_virtual_traces": 30,
+  "forecast_modes": {
+    "blackout": {
+      "anchor_fallback_points": 1320,
+      "complete_warning_window_required": true,
+      "eligible_events": 49,
+      "events_by_age": {
+        "adolescent": 1,
+        "adult": 5,
+        "child": 43
+      },
+      "false_alerts_per_day": {
+        "flat": 0.6946778711484594,
+        "ridge": 0.896358543417367,
+        "trend": 2.5210084033613445
+      },
+      "forecast_points": 42840,
+      "low_target_points": 2551,
+      "median_lead_on_detected": {
+        "flat": 15.0,
+        "ridge": 15.0,
+        "trend": 12.0
+      },
+      "missed_events": {
+        "flat": 30,
+        "ridge": 29,
+        "trend": 10
+      },
+      "missed_low_points": {
+        "flat": 599,
+        "ridge": 857,
+        "trend": 599
+      },
+      "profiles_with_events": 6,
+      "severe_events": 18
+    },
+    "blackout_warning_subset": {
+      "anchor_fallback_points": null,
+      "complete_warning_window_required": true,
+      "eligible_events": 0,
+      "events_by_age": {
+        "adolescent": 0,
+        "adult": 0,
+        "child": 0
+      },
+      "false_alerts_per_day": null,
+      "forecast_points": null,
+      "low_target_points": null,
+      "median_lead_on_detected": {
+        "flat": null,
+        "ridge": null,
+        "trend": null
+      },
+      "missed_events": {
+        "flat": 0,
+        "ridge": 0,
+        "trend": 0
+      },
+      "missed_low_points": null,
+      "profiles_with_events": 0,
+      "severe_events": 0
+    },
+    "packet_loss": {
+      "anchor_fallback_points": 30,
+      "complete_warning_window_required": true,
+      "eligible_events": 49,
+      "events_by_age": {
+        "adolescent": 1,
+        "adult": 5,
+        "child": 43
+      },
+      "false_alerts_per_day": {
+        "flat": 0.6946778711484594,
+        "ridge": 0.9299719887955182,
+        "trend": 2.5210084033613445
+      },
+      "forecast_points": 42840,
+      "low_target_points": 2551,
+      "median_lead_on_detected": {
+        "flat": 15.0,
+        "ridge": 15.0,
+        "trend": 12.0
+      },
+      "missed_events": {
+        "flat": 30,
+        "ridge": 29,
+        "trend": 10
+      },
+      "missed_low_points": {
+        "flat": 599,
+        "ridge": 858,
+        "trend": 599
+      },
+      "profiles_with_events": 6,
+      "severe_events": 18
+    }
+  },
+  "gates": {
+    "blackout_coverage": false,
+    "detection_noninferiority": false,
+    "event_coverage": false,
+    "false_alert_budget": true,
+    "no_simulator_terminal": true
+  },
+  "model_sha256": "8b42cb317fc385da574ba3447298a6b35498e2a95da1080f31dd45c85e762bba",
+  "scope": "virtual cases only; not a controller",
+  "terminals": []
+}

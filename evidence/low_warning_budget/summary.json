@@ -1,0 +1,3805 @@
+{
+  "frozen_warning_sha256": "269e08b76890066f97482c6dd3c115e262d3c423a32807ce5f1a5aaa6e2549b4",
+  "gates": {
+    "age_coverage": true,
+    "blackout_recall_not_worse": true,
+    "candidate_test_budget": true,
+    "comparable_test_false_alerts": true,
+    "warning_gain": false
+  },
+  "passes_hybrid_gate": false,
+  "scope": "balanced hybrid synthetic excursions over upstream simulator backgrounds, not true physiology validation",
+  "test": {
+    "blackout": {
+      "candidate": {
+        "by_age": {
+          "adolescent": {
+            "events": 36,
+            "hits": 0
+          },
+          "adult": {
+            "events": 36,
+            "hits": 0
+          },
+          "child": {
+            "events": 36,
+            "hits": 0
+          }
+        },
+        "details": [
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 132,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 81,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 78,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 108,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 81,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 87,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 132,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 78,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 87,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 132,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 135,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 108,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 108,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 87,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 93,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 93,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 135,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 81,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 135,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 78,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 5
+          }
+        ],
+        "events": 108,
+        "false_alerts": 23,
+        "false_alerts_per_day": 0.8812260536398467,
+        "hits": 0,
+        "macro_age_recall": 0.0,
+        "per_profile": {
+          "adolescent#008": {
+            "events": 12,
+            "false_alerts": 2,
+            "hits": 0,
+            "points": 1392
+          },
+          "adolescent#009": {
+            "events": 12,
+            "false_alerts": 4,
+            "hits": 0,
+            "points": 1392
+          },
+          "adolescent#010": {
+            "events": 12,
+            "false_alerts": 2,
+            "hits": 0,
+            "points": 1392
+          },
+          "adult#008": {
+            "events": 12,
+            "false_alerts": 4,
+            "hits": 0,
+            "points": 1392
+          },
+          "adult#009": {
+            "events": 12,
+            "false_alerts": 2,
+            "hits": 0,
+            "points": 1392
+          },
+          "adult#010": {
+            "events": 12,
+            "false_alerts": 2,
+            "hits": 0,
+            "points": 1392
+          },
+          "child#008": {
+            "events": 12,
+            "false_alerts": 3,
+            "hits": 0,
+            "points": 1392
+          },
+          "child#009": {
+            "events": 12,
+            "false_alerts": 1,
+            "hits": 0,
+            "points": 1392
+          },
+          "child#010": {
+            "events": 12,
+            "false_alerts": 3,
+            "hits": 0,
+            "points": 1392
+          }
+        },
+        "threshold": 0.863941740371892
+      },
+      "trend": {
+        "by_age": {
+          "adolescent": {
+            "events": 36,
+            "hits": 0
+          },
+          "adult": {
+            "events": 36,
+            "hits": 0
+          },
+          "child": {
+            "events": 36,
+            "hits": 0
+          }
+        },
+        "details": [
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 132,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 81,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 78,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 108,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 81,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 87,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 132,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 78,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 87,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 132,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 135,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 108,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 108,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 87,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 93,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 93,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 135,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 81,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 135,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 78,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 5
+          }
+        ],
+        "events": 108,
+        "false_alerts": 15,
+        "false_alerts_per_day": 0.5747126436781609,
+        "hits": 0,
+        "macro_age_recall": 0.0,
+        "per_profile": {
+          "adolescent#008": {
+            "events": 12,
+            "false_alerts": 2,
+            "hits": 0,
+            "points": 1392
+          },
+          "adolescent#009": {
+            "events": 12,
+            "false_alerts": 2,
+            "hits": 0,
+            "points": 1392
+          },
+          "adolescent#010": {
+            "events": 12,
+            "false_alerts": 1,
+            "hits": 0,
+            "points": 1392
+          },
+          "adult#008": {
+            "events": 12,
+            "false_alerts": 1,
+            "hits": 0,
+            "points": 1392
+          },
+          "adult#009": {
+            "events": 12,
+            "false_alerts": 3,
+            "hits": 0,
+            "points": 1392
+          },
+          "adult#010": {
+            "events": 12,
+            "false_alerts": 1,
+            "hits": 0,
+            "points": 1392
+          },
+          "child#008": {
+            "events": 12,
+            "false_alerts": 3,
+            "hits": 0,
+            "points": 1392
+          },
+          "child#009": {
+            "events": 12,
+            "false_alerts": 2,
+            "hits": 0,
+            "points": 1392
+          },
+          "child#010": {
+            "events": 12,
+            "false_alerts": 0,
+            "hits": 0,
+            "points": 1392
+          }
+        },
+        "threshold": -20.774686948343223
+      }
+    },
+    "ordinary": {
+      "candidate": {
+        "by_age": {
+          "adolescent": {
+            "events": 36,
+            "hits": 0
+          },
+          "adult": {
+            "events": 36,
+            "hits": 1
+          },
+          "child": {
+            "events": 36,
+            "hits": 5
+          }
+        },
+        "details": [
+          {
+            "event_minute": 84,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 132,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 81,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 78,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 108,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 81,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 87,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 132,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 78,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 87,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 132,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 135,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 108,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 108,
+            "lead_min": 6,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 99,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 87,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 93,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 93,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 135,
+            "lead_min": 9,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 81,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 135,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 117,
+            "lead_min": 6,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 78,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 5
+          }
+        ],
+        "events": 108,
+        "false_alerts": 24,
+        "false_alerts_per_day": 0.9195402298850575,
+        "hits": 6,
+        "macro_age_recall": 0.05555555555555556,
+        "per_profile": {
+          "adolescent#008": {
+            "events": 12,
+            "false_alerts": 2,
+            "hits": 0,
+            "points": 1392
+          },
+          "adolescent#009": {
+            "events": 12,
+            "false_alerts": 4,
+            "hits": 0,
+            "points": 1392
+          },
+          "adolescent#010": {
+            "events": 12,
+            "false_alerts": 2,
+            "hits": 0,
+            "points": 1392
+          },
+          "adult#008": {
+            "events": 12,
+            "false_alerts": 5,
+            "hits": 1,
+            "points": 1392
+          },
+          "adult#009": {
+            "events": 12,
+            "false_alerts": 2,
+            "hits": 0,
+            "points": 1392
+          },
+          "adult#010": {
+            "events": 12,
+            "false_alerts": 2,
+            "hits": 0,
+            "points": 1392
+          },
+          "child#008": {
+            "events": 12,
+            "false_alerts": 3,
+            "hits": 2,
+            "points": 1392
+          },
+          "child#009": {
+            "events": 12,
+            "false_alerts": 1,
+            "hits": 1,
+            "points": 1392
+          },
+          "child#010": {
+            "events": 12,
+            "false_alerts": 3,
+            "hits": 2,
+            "points": 1392
+          }
+        },
+        "threshold": 0.863941740371892
+      },
+      "trend": {
+        "by_age": {
+          "adolescent": {
+            "events": 36,
+            "hits": 7
+          },
+          "adult": {
+            "events": 36,
+            "hits": 7
+          },
+          "child": {
+            "events": 36,
+            "hits": 8
+          }
+        },
+        "details": [
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 132,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 81,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#008",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 96,
+            "lead_min": 9,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 114,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 78,
+            "lead_min": 6,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 105,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 108,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 81,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 87,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 96,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 132,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 90,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adult#010",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 102,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 111,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 120,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": 6,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#008",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 78,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 87,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#009",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 132,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 99,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 135,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 108,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 90,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 102,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "adolescent#010",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 120,
+            "lead_min": 9,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 117,
+            "lead_min": 12,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 108,
+            "lead_min": 6,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 99,
+            "lead_min": 6,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 99,
+            "lead_min": 6,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 123,
+            "lead_min": 9,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 96,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 87,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#008",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 93,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 111,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 93,
+            "lead_min": 3,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 84,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 105,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 135,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 5
+          },
+          {
+            "event_minute": 129,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 81,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 1
+          },
+          {
+            "event_minute": 126,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 2
+          },
+          {
+            "event_minute": 114,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 3
+          },
+          {
+            "event_minute": 135,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 4
+          },
+          {
+            "event_minute": 123,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 0,
+            "tape": 5
+          },
+          {
+            "event_minute": 96,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 99,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 1
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 2
+          },
+          {
+            "event_minute": 117,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 3
+          },
+          {
+            "event_minute": 78,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 4
+          },
+          {
+            "event_minute": 120,
+            "lead_min": null,
+            "pair_arm": "dip",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 5
+          }
+        ],
+        "events": 108,
+        "false_alerts": 31,
+        "false_alerts_per_day": 1.1877394636015326,
+        "hits": 22,
+        "macro_age_recall": 0.20370370370370372,
+        "per_profile": {
+          "adolescent#008": {
+            "events": 12,
+            "false_alerts": 5,
+            "hits": 4,
+            "points": 1392
+          },
+          "adolescent#009": {
+            "events": 12,
+            "false_alerts": 3,
+            "hits": 1,
+            "points": 1392
+          },
+          "adolescent#010": {
+            "events": 12,
+            "false_alerts": 2,
+            "hits": 2,
+            "points": 1392
+          },
+          "adult#008": {
+            "events": 12,
+            "false_alerts": 2,
+            "hits": 1,
+            "points": 1392
+          },
+          "adult#009": {
+            "events": 12,
+            "false_alerts": 5,
+            "hits": 4,
+            "points": 1392
+          },
+          "adult#010": {
+            "events": 12,
+            "false_alerts": 3,
+            "hits": 2,
+            "points": 1392
+          },
+          "child#008": {
+            "events": 12,
+            "false_alerts": 5,
+            "hits": 7,
+            "points": 1392
+          },
+          "child#009": {
+            "events": 12,
+            "false_alerts": 5,
+            "hits": 1,
+            "points": 1392
+          },
+          "child#010": {
+            "events": 12,
+            "false_alerts": 1,
+            "hits": 0,
+            "points": 1392
+          }
+        },
+        "threshold": -20.774686948343223
+      }
+    }
+  },
+  "test_profiles": [
+    "adolescent#008",
+    "adolescent#009",
+    "adolescent#010",
+    "adult#008",
+    "adult#009",
+    "adult#010",
+    "child#008",
+    "child#009",
+    "child#010"
+  ]
+}

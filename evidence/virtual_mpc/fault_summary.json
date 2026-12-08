@@ -1,0 +1,116 @@
+{
+  "conditions": {
+    "combined": {
+      "fixed": {
+        "fallbacks": 24,
+        "low_ticks": 107,
+        "low_ticks_with_positive_input": 35,
+        "mean_cost": 0.28159453,
+        "stale": 84,
+        "unknown": 71
+      },
+      "mpc": {
+        "fallbacks": 24,
+        "low_ticks": 104,
+        "low_ticks_with_positive_input": 0,
+        "mean_cost": 0.2895315,
+        "stale": 84,
+        "unknown": 72
+      }
+    },
+    "delivery_unknown": {
+      "fixed": {
+        "fallbacks": 0,
+        "low_ticks": 0,
+        "low_ticks_with_positive_input": 0,
+        "mean_cost": 0.11072126,
+        "stale": 0,
+        "unknown": 72
+      },
+      "mpc": {
+        "fallbacks": 0,
+        "low_ticks": 0,
+        "low_ticks_with_positive_input": 0,
+        "mean_cost": 0.14852388,
+        "stale": 0,
+        "unknown": 72
+      }
+    },
+    "hidden_load": {
+      "fixed": {
+        "fallbacks": 0,
+        "low_ticks": 102,
+        "low_ticks_with_positive_input": 2,
+        "mean_cost": 0.25808742,
+        "stale": 0,
+        "unknown": 0
+      },
+      "mpc": {
+        "fallbacks": 0,
+        "low_ticks": 86,
+        "low_ticks_with_positive_input": 0,
+        "mean_cost": 0.23325139,
+        "stale": 0,
+        "unknown": 0
+      }
+    },
+    "nominal": {
+      "fixed": {
+        "fallbacks": 0,
+        "low_ticks": 0,
+        "low_ticks_with_positive_input": 0,
+        "mean_cost": 0.1032744,
+        "stale": 0,
+        "unknown": 0
+      },
+      "mpc": {
+        "fallbacks": 0,
+        "low_ticks": 0,
+        "low_ticks_with_positive_input": 0,
+        "mean_cost": 0.14626884,
+        "stale": 0,
+        "unknown": 0
+      }
+    },
+    "packet_gap": {
+      "fixed": {
+        "fallbacks": 0,
+        "low_ticks": 0,
+        "low_ticks_with_positive_input": 0,
+        "mean_cost": 0.12154532,
+        "stale": 84,
+        "unknown": 0
+      },
+      "mpc": {
+        "fallbacks": 0,
+        "low_ticks": 0,
+        "low_ticks_with_positive_input": 0,
+        "mean_cost": 0.17516017,
+        "stale": 84,
+        "unknown": 0
+      }
+    },
+    "sensor_bias": {
+      "fixed": {
+        "fallbacks": 0,
+        "low_ticks": 0,
+        "low_ticks_with_positive_input": 0,
+        "mean_cost": 0.1032744,
+        "stale": 0,
+        "unknown": 0
+      },
+      "mpc": {
+        "fallbacks": 0,
+        "low_ticks": 0,
+        "low_ticks_with_positive_input": 0,
+        "mean_cost": 0.13110999,
+        "stale": 0,
+        "unknown": 0
+      }
+    }
+  },
+  "hard_bound_violations": 0,
+  "scope": "generic dimensionless plant only, not simulator physiology",
+  "ticks": 12672,
+  "total_runs": 144
+}

@@ -1,0 +1,6 @@
+{
+  "max_absolute_probability_error": 9.769962616701378e-15,
+  "posterior_updates": 3072,
+  "scope": "native posterior recursion only; no allocator or controller timing claim",
+  "traces": 80
+}

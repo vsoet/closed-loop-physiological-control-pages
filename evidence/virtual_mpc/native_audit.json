@@ -1,0 +1,1 @@
+{"ticks":50000,"accepted":15000,"fallback":5000,"blocked":30000,"low_veto":10655,"invalid":5000,"violations":0,"allocation_api_calls":0,"p50_us":0.095000000000000001,"p95_us":205.899,"p99_us":314.09800000000001,"max_us":4600.3689999999997,"solve_ticks":15000,"solve_p50_us":153.70400000000001,"solve_p99_us":459.44099999999997,"reason_counts":[15000,5000,10655,5000,5000,4345,5000]}

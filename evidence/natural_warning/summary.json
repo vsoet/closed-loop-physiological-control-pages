@@ -1,0 +1,944 @@
+{
+  "blackout_warning_windows_with_unavailable_input": 0,
+  "gates": {
+    "blackout_availability_coverage": false,
+    "candidate_test_budget": false,
+    "candidate_warning_time": true,
+    "matched_test_burden": true,
+    "no_terminals": true,
+    "ordinary_recall_gain": true,
+    "test_age_events": false,
+    "test_low_profiles": false
+  },
+  "passes_further_offline_gate": false,
+  "scope": "unmodified virtual physiology; offline only",
+  "source_model_sha256": "77676ed34f3b9eb51115936285f5f30b3b51ce86f120ab37b13125e2162a6eef",
+  "test": {
+    "blackout": {
+      "candidate": {
+        "by_age": {
+          "adolescent": {
+            "events": 0,
+            "hits": 0
+          },
+          "adult": {
+            "events": 4,
+            "hits": 2
+          },
+          "child": {
+            "events": 14,
+            "hits": 9
+          }
+        },
+        "details": [
+          {
+            "event_minute": 1521,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 3030,
+            "lead_min": 12,
+            "pair_arm": "natural_blackout",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 1566,
+            "lead_min": 15,
+            "pair_arm": "natural_blackout",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 3099,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1593,
+            "lead_min": 9,
+            "pair_arm": "natural_blackout",
+            "profile": "child#002",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 1569,
+            "lead_min": 12,
+            "pair_arm": "natural_blackout",
+            "profile": "child#002",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 2964,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "child#002",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1029,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 2448,
+            "lead_min": 15,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 3873,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 4257,
+            "lead_min": 12,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 1029,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1329,
+            "lead_min": 15,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 2421,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 3588,
+            "lead_min": 15,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 3873,
+            "lead_min": 9,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1116,
+            "lead_min": 15,
+            "pair_arm": "natural_blackout",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 2532,
+            "lead_min": 15,
+            "pair_arm": "natural_blackout",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 0
+          }
+        ],
+        "events": 18,
+        "false_alerts": 77,
+        "false_alerts_per_day": 1.4379084967320261,
+        "fraction_of_ticks_in_warning": 0.03271864301276066,
+        "fraction_unavailable": 0.04547930283224401,
+        "hits": 11,
+        "macro_age_recall": 0.5714285714285714,
+        "per_profile": {
+          "adolescent#002": {
+            "events": 0,
+            "false_alerts": 8,
+            "hits": 0,
+            "points": 2856
+          },
+          "adolescent#009": {
+            "events": 0,
+            "false_alerts": 0,
+            "hits": 0,
+            "points": 2856
+          },
+          "adolescent#010": {
+            "events": 0,
+            "false_alerts": 0,
+            "hits": 0,
+            "points": 2856
+          },
+          "adult#002": {
+            "events": 0,
+            "false_alerts": 3,
+            "hits": 0,
+            "points": 2856
+          },
+          "adult#009": {
+            "events": 4,
+            "false_alerts": 14,
+            "hits": 2,
+            "points": 2856
+          },
+          "adult#010": {
+            "events": 0,
+            "false_alerts": 3,
+            "hits": 0,
+            "points": 2856
+          },
+          "child#002": {
+            "events": 3,
+            "false_alerts": 10,
+            "hits": 2,
+            "points": 2856
+          },
+          "child#009": {
+            "events": 9,
+            "false_alerts": 19,
+            "hits": 5,
+            "points": 2856
+          },
+          "child#010": {
+            "events": 2,
+            "false_alerts": 20,
+            "hits": 2,
+            "points": 2856
+          }
+        },
+        "threshold": 0.7507530152382206
+      },
+      "trend": {
+        "by_age": {
+          "adolescent": {
+            "events": 0,
+            "hits": 0
+          },
+          "adult": {
+            "events": 4,
+            "hits": 2
+          },
+          "child": {
+            "events": 14,
+            "hits": 6
+          }
+        },
+        "details": [
+          {
+            "event_minute": 1521,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 3030,
+            "lead_min": 15,
+            "pair_arm": "natural_blackout",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 1566,
+            "lead_min": 15,
+            "pair_arm": "natural_blackout",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 3099,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1593,
+            "lead_min": 15,
+            "pair_arm": "natural_blackout",
+            "profile": "child#002",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 1569,
+            "lead_min": 15,
+            "pair_arm": "natural_blackout",
+            "profile": "child#002",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 2964,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "child#002",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1029,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 2448,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 3873,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 4257,
+            "lead_min": 15,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 1029,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1329,
+            "lead_min": 15,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 2421,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 3588,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 3873,
+            "lead_min": 12,
+            "pair_arm": "natural_blackout",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1116,
+            "lead_min": 15,
+            "pair_arm": "natural_blackout",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 2532,
+            "lead_min": null,
+            "pair_arm": "natural_blackout",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 0
+          }
+        ],
+        "events": 18,
+        "false_alerts": 66,
+        "false_alerts_per_day": 1.2324929971988796,
+        "fraction_of_ticks_in_warning": 0.02415966386554622,
+        "fraction_unavailable": 0.04547930283224401,
+        "hits": 8,
+        "macro_age_recall": 0.4642857142857143,
+        "per_profile": {
+          "adolescent#002": {
+            "events": 0,
+            "false_alerts": 8,
+            "hits": 0,
+            "points": 2856
+          },
+          "adolescent#009": {
+            "events": 0,
+            "false_alerts": 1,
+            "hits": 0,
+            "points": 2856
+          },
+          "adolescent#010": {
+            "events": 0,
+            "false_alerts": 0,
+            "hits": 0,
+            "points": 2856
+          },
+          "adult#002": {
+            "events": 0,
+            "false_alerts": 3,
+            "hits": 0,
+            "points": 2856
+          },
+          "adult#009": {
+            "events": 4,
+            "false_alerts": 9,
+            "hits": 2,
+            "points": 2856
+          },
+          "adult#010": {
+            "events": 0,
+            "false_alerts": 3,
+            "hits": 0,
+            "points": 2856
+          },
+          "child#002": {
+            "events": 3,
+            "false_alerts": 12,
+            "hits": 2,
+            "points": 2856
+          },
+          "child#009": {
+            "events": 9,
+            "false_alerts": 18,
+            "hits": 3,
+            "points": 2856
+          },
+          "child#010": {
+            "events": 2,
+            "false_alerts": 12,
+            "hits": 1,
+            "points": 2856
+          }
+        },
+        "threshold": -60.167402916512515
+      }
+    },
+    "ordinary": {
+      "candidate": {
+        "by_age": {
+          "adolescent": {
+            "events": 0,
+            "hits": 0
+          },
+          "adult": {
+            "events": 4,
+            "hits": 2
+          },
+          "child": {
+            "events": 14,
+            "hits": 9
+          }
+        },
+        "details": [
+          {
+            "event_minute": 1521,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 3030,
+            "lead_min": 12,
+            "pair_arm": "natural_ordinary",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 1566,
+            "lead_min": 15,
+            "pair_arm": "natural_ordinary",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 3099,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1593,
+            "lead_min": 9,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#002",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 1569,
+            "lead_min": 12,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#002",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 2964,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#002",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1029,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 2448,
+            "lead_min": 15,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 3873,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 4257,
+            "lead_min": 12,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 1029,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1329,
+            "lead_min": 15,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 2421,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 3588,
+            "lead_min": 15,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 3873,
+            "lead_min": 9,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1116,
+            "lead_min": 15,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 2532,
+            "lead_min": 15,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 0
+          }
+        ],
+        "events": 18,
+        "false_alerts": 80,
+        "false_alerts_per_day": 1.4939309056956116,
+        "fraction_of_ticks_in_warning": 0.03392468098350451,
+        "fraction_unavailable": 0.0,
+        "hits": 11,
+        "macro_age_recall": 0.5714285714285714,
+        "per_profile": {
+          "adolescent#002": {
+            "events": 0,
+            "false_alerts": 8,
+            "hits": 0,
+            "points": 2856
+          },
+          "adolescent#009": {
+            "events": 0,
+            "false_alerts": 0,
+            "hits": 0,
+            "points": 2856
+          },
+          "adolescent#010": {
+            "events": 0,
+            "false_alerts": 0,
+            "hits": 0,
+            "points": 2856
+          },
+          "adult#002": {
+            "events": 0,
+            "false_alerts": 3,
+            "hits": 0,
+            "points": 2856
+          },
+          "adult#009": {
+            "events": 4,
+            "false_alerts": 14,
+            "hits": 2,
+            "points": 2856
+          },
+          "adult#010": {
+            "events": 0,
+            "false_alerts": 3,
+            "hits": 0,
+            "points": 2856
+          },
+          "child#002": {
+            "events": 3,
+            "false_alerts": 10,
+            "hits": 2,
+            "points": 2856
+          },
+          "child#009": {
+            "events": 9,
+            "false_alerts": 21,
+            "hits": 5,
+            "points": 2856
+          },
+          "child#010": {
+            "events": 2,
+            "false_alerts": 21,
+            "hits": 2,
+            "points": 2856
+          }
+        },
+        "threshold": 0.7507530152382206
+      },
+      "trend": {
+        "by_age": {
+          "adolescent": {
+            "events": 0,
+            "hits": 0
+          },
+          "adult": {
+            "events": 4,
+            "hits": 2
+          },
+          "child": {
+            "events": 14,
+            "hits": 6
+          }
+        },
+        "details": [
+          {
+            "event_minute": 1521,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 3030,
+            "lead_min": 15,
+            "pair_arm": "natural_ordinary",
+            "profile": "adult#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 1566,
+            "lead_min": 15,
+            "pair_arm": "natural_ordinary",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 3099,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "adult#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1593,
+            "lead_min": 15,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#002",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 1569,
+            "lead_min": 15,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#002",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 2964,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#002",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1029,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 2448,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 3873,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 4257,
+            "lead_min": 15,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 0,
+            "tape": 0
+          },
+          {
+            "event_minute": 1029,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1329,
+            "lead_min": 15,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 2421,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 3588,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 3873,
+            "lead_min": 12,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#009",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 1116,
+            "lead_min": 15,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 0
+          },
+          {
+            "event_minute": 2532,
+            "lead_min": null,
+            "pair_arm": "natural_ordinary",
+            "profile": "child#010",
+            "rep": 1,
+            "tape": 0
+          }
+        ],
+        "events": 18,
+        "false_alerts": 66,
+        "false_alerts_per_day": 1.2324929971988796,
+        "fraction_of_ticks_in_warning": 0.02415966386554622,
+        "fraction_unavailable": 0.0,
+        "hits": 8,
+        "macro_age_recall": 0.4642857142857143,
+        "per_profile": {
+          "adolescent#002": {
+            "events": 0,
+            "false_alerts": 8,
+            "hits": 0,
+            "points": 2856
+          },
+          "adolescent#009": {
+            "events": 0,
+            "false_alerts": 1,
+            "hits": 0,
+            "points": 2856
+          },
+          "adolescent#010": {
+            "events": 0,
+            "false_alerts": 0,
+            "hits": 0,
+            "points": 2856
+          },
+          "adult#002": {
+            "events": 0,
+            "false_alerts": 3,
+            "hits": 0,
+            "points": 2856
+          },
+          "adult#009": {
+            "events": 4,
+            "false_alerts": 9,
+            "hits": 2,
+            "points": 2856
+          },
+          "adult#010": {
+            "events": 0,
+            "false_alerts": 3,
+            "hits": 0,
+            "points": 2856
+          },
+          "child#002": {
+            "events": 3,
+            "false_alerts": 12,
+            "hits": 2,
+            "points": 2856
+          },
+          "child#009": {
+            "events": 9,
+            "false_alerts": 18,
+            "hits": 3,
+            "points": 2856
+          },
+          "child#010": {
+            "events": 2,
+            "false_alerts": 12,
+            "hits": 1,
+            "points": 2856
+          }
+        },
+        "threshold": -60.167402916512515
+      }
+    }
+  },
+  "test_low_profiles_by_age": {
+    "adolescent": 0,
+    "adult": 1,
+    "child": 3
+  },
+  "test_profiles": [
+    "adolescent#002",
+    "adolescent#009",
+    "adolescent#010",
+    "adult#002",
+    "adult#009",
+    "adult#010",
+    "child#002",
+    "child#009",
+    "child#010"
+  ],
+  "test_replays": 18,
+  "test_terminals": []
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Reproducible virtual research on glucose forecasting, missed low warnings, and standalone constrained control. Not a clinical product.">
+<title>Closed-Loop Physiological Control | Simulation Research</title>
+<style>
+:root{color-scheme:dark;--bg:#0e1720;--paper:#162634;--ink:#edf5fc;--dim:#b6c9d7;--mint:#7ee3d2;--edge:#3c5668;--warn:#ffd2ae}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:30px clamp(16px,4vw,50px) 54px}nav{display:flex;flex-wrap:wrap;gap:9px 20px;margin-bottom:32px}a{color:var(--mint);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--warn);outline-offset:4px}
+h1{font-size:clamp(2.25rem,7vw,4.4rem);line-height:1.03;max-width:850px;margin:10px 0 16px;letter-spacing:-.04em}
+h2{font-size:clamp(1.55rem,3.4vw,2.4rem);line-height:1.14;margin:.2em 0 .6em}h3{font-size:1.13rem;line-height:1.3;margin-top:0}
+p{margin:.5em 0 1em;color:var(--dim)}.eyebrow{color:var(--mint);font-weight:650;text-transform:uppercase;letter-spacing:.14em;font-size:.77rem}
+.banner{border-left:3px solid var(--warn);background:#221e1d;color:#ffe1c8;margin-top:25px;padding:12px 16px;border-radius:4px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.actions a{border-radius:8px;border:1px solid var(--edge);padding:9px 13px;text-decoration:none;font-weight:650}
+.actions .main{background:var(--mint);color:#092621;border-color:var(--mint)}
+section{margin:42px 0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.card{background:var(--paper);border:1px solid var(--edge);padding:17px;border-radius:11px}.metric{font-size:1.75rem;font-weight:720;color:var(--ink);letter-spacing:-.035em}
+small{color:var(--dim)}li{margin:.4em 0}ul{padding-left:1.2em}.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+code{overflow-wrap:anywhere;color:var(--ink)}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--edge);text-align:left;padding:8px 5px}th{color:var(--mint)}
+footer{border-top:1px solid var(--edge);padding-top:15px;color:var(--dim);font-size:.89rem}
+@media (max-width:670px){.grid,.split{grid-template-columns:1fr}nav{margin-bottom:22px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body><main>
+<nav aria-label="Sections"><a href="#results">Results</a><a href="#verification">Verification</a><a href="#downloads">Downloads</a></nav>
+<header><div class="eyebrow">Offline simulation research · December 2026</div>
+<h1>Closed-Loop Physiological Control</h1>
+<p>Can a glucose-only warning model anticipate virtual low events reliably enough to justify a controller comparison? The study found a useful numerical control fixture, but the warning evidence did not clear the integration gates.</p>
+<div class="banner"><strong>Research only.</strong> No human data, dosing recommendations, device connections, or clinical safety claim. The warning model was <strong>not</strong> connected to a physiological controller.</div>
+<div class="actions"><a class="main" href="research-dossier.pdf">Research dossier (PDF)</a><a href="replay.html">Interactive trace replay</a><a href="reproducibility.zip">Reproducibility bundle (ZIP)</a></div>
+</header>
+<section id="results"><div class="eyebrow">01 / Outcome</div><h2>What the tests showed</h2>
+<div class="grid">
+<div class="card"><div class="metric">420 virtual days</div><p>All 30 profiles completed the 14-day announced-meal reference. Mean time in range was 85.3%; that average concealed 19.3% time below 70 mg/dL in the virtual child group.</p><a href="evidence/announced_reference_summary.json">Reference data</a></div>
+<div class="card"><div class="metric">6 of 28</div><p>In 63 fresh virtual days, the frozen warning model caught 6 of 28 lows with deliberately aligned blackouts, versus 10 of 28 for trend. No adolescent lows occurred in this test.</p><a href="evidence/coverage_closeout/summary.json">Blackout results</a></div>
+<div class="card"><div class="metric">~154 µs</div><p>Solve-only native median on the dimensionless fixture, above the 50 µs goal. There were no hard-bound violations in the 50,000-call audit or 144 matched fault runs.</p><a href="evidence/virtual_mpc/native_audit.json">Native audit</a></div>
+</div></section>
+<section id="verification"><div class="eyebrow">02 / Evidence</div><h2>Forecast accuracy is not warning reliability</h2>
+<div class="split"><div class="card"><h3>Physiology and warning experiments</h3><ul>
+<li><a href="evidence/estimator/summary.json">Virtual meal detector and confounding challenge</a></li>
+<li><a href="evidence/estimator/diagnostic_frontier.csv">Detector threshold sweep</a> · <a href="evidence/estimator/native_parity.json">C++ parity</a></li>
+<li><a href="evidence/estimator/plant_pilot_summary.json">Independent virtual plant pilot</a></li>
+<li><a href="evidence/forecast_refit/summary.json">Held-out forecast refit</a> · <a href="evidence/forecast_low_glucose/summary.json">Low-event challenge</a></li>
+<li><a href="evidence/low_warning_budget/summary.json">Matched false-alert budget</a> · <a href="evidence/natural_warning/summary.json">Fresh unmodified virtual episodes</a></li>
+</ul></div>
+<div class="card"><h3>Standalone control engineering</h3><ul>
+<li><a href="evidence/virtual_mpc/oracle.json">Independent numerical solve checks</a></li>
+<li><a href="evidence/virtual_mpc/native_audit.json">Native timing and allocation-hook audit</a></li>
+<li><a href="evidence/virtual_mpc/fault_summary.json">Fault results</a> · <a href="evidence/virtual_mpc/fault_trials.csv">Trial rows (CSV)</a></li>
+<li><a href="replay.html">Replay six fixed dimensionless scenarios</a></li>
+</ul><p>The abstract control model is not a substitute for a matched physiological MPC experiment. No such closed-loop efficacy comparison was performed.</p></div></div></section>
+<section id="downloads"><div class="eyebrow">03 / Reproduction</div><h2>Audit the whole study</h2>
+<p>The bundle includes the source, configs, hazard matrix, synthetic trace archives, per-run results, verification scripts, and the offline viewer. Unpack it and start with <code>README.md</code> and <code>docs/PROJECT_CLOSEOUT.md</code>. The Linux verification entry point is <code>bash scripts/verify_closeout.sh</code>.</p>
+<div class="actions"><a href="reproducibility.zip">Download reproducibility bundle</a><a href="research-dossier.pdf">Download research dossier</a><a href="SHA256SUMS.txt">File checksums</a></div></section>
+<footer>Simulation-only research evidence. No claim of device readiness, regulatory conformity, or clinical benefit.</footer>
+</main></body></html>
