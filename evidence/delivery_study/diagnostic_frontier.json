@@ -1,0 +1,106 @@
+{
+  "results": {
+    "ordinary": {
+      "glucose_only": {
+        "by_age": {
+          "adolescent": {
+            "events": 0,
+            "hits": 0
+          },
+          "adult": {
+            "events": 3,
+            "hits": 1
+          },
+          "child": {
+            "events": 17,
+            "hits": 9
+          }
+        },
+        "events": 20,
+        "false_alerts": 47,
+        "false_alerts_per_day": 0.8776844070961719,
+        "fraction_of_ticks_in_warning": 0.02513227513227513,
+        "fraction_unavailable": 0.0,
+        "hits": 10,
+        "macro_age_recall": 0.43137254901960786,
+        "threshold": 0.7991857760984675
+      },
+      "with_delivery": {
+        "by_age": {
+          "adolescent": {
+            "events": 0,
+            "hits": 0
+          },
+          "adult": {
+            "events": 3,
+            "hits": 1
+          },
+          "child": {
+            "events": 17,
+            "hits": 9
+          }
+        },
+        "events": 20,
+        "false_alerts": 50,
+        "false_alerts_per_day": 0.9337068160597572,
+        "fraction_of_ticks_in_warning": 0.029295051353874883,
+        "fraction_unavailable": 0.0,
+        "hits": 10,
+        "macro_age_recall": 0.43137254901960786,
+        "threshold": 0.7479384926030506
+      }
+    },
+    "targeted": {
+      "glucose_only": {
+        "by_age": {
+          "adolescent": {
+            "events": 0,
+            "hits": 0
+          },
+          "adult": {
+            "events": 3,
+            "hits": 1
+          },
+          "child": {
+            "events": 17,
+            "hits": 6
+          }
+        },
+        "events": 20,
+        "false_alerts": 41,
+        "false_alerts_per_day": 0.765639589169001,
+        "fraction_of_ticks_in_warning": 0.020930594460006224,
+        "fraction_unavailable": 0.0,
+        "hits": 7,
+        "macro_age_recall": 0.3431372549019608,
+        "threshold": 0.809492677955602
+      },
+      "with_delivery": {
+        "by_age": {
+          "adolescent": {
+            "events": 0,
+            "hits": 0
+          },
+          "adult": {
+            "events": 3,
+            "hits": 1
+          },
+          "child": {
+            "events": 17,
+            "hits": 6
+          }
+        },
+        "events": 20,
+        "false_alerts": 51,
+        "false_alerts_per_day": 0.9523809523809524,
+        "fraction_of_ticks_in_warning": 0.029295051353874883,
+        "fraction_unavailable": 0.0,
+        "hits": 7,
+        "macro_age_recall": 0.3431372549019608,
+        "threshold": 0.7421254858032745
+      }
+    }
+  },
+  "scope": "post-hoc held-out threshold sweep; not an operating point, does not modify gate",
+  "shared_cap_false_alerts_per_day": 1.0
+}

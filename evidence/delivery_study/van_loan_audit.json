@@ -1,0 +1,21 @@
+{
+  "durations_min": [
+    0.0,
+    1.5,
+    3.0,
+    6.0,
+    9.5,
+    15.0,
+    30.0,
+    45.0
+  ],
+  "input_propagated_during_mask": true,
+  "max_error": {
+    "covariance": 2.1316282072803006e-14,
+    "input": 2.1316282072803006e-14,
+    "phi": 3.552713678800501e-15
+  },
+  "min_discrete_covariance_eigenvalue": 0.0,
+  "positive_forecast_variance": true,
+  "prefix_unchanged": true
+}

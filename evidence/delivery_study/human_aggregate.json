@@ -1,0 +1,89 @@
+{
+  "delivery_features": "three strictly prior pump bolus-history totals; no basal delivery reconstruction",
+  "evaluation": "leave-one-participant-out; whole forecast window held out; fixed ridge strength; no prospective use",
+  "exploratory_clock_sensitivity": {
+    "-15": {
+      "baseline": {
+        "pooled_low_label_recall_at_fixed_70": 0.436893,
+        "pooled_nonlow_false_positive_fraction_at_fixed_70": 0.007564,
+        "subject_macro_MAE_mg_dL": 14.114696
+      },
+      "eligible_participants": 6,
+      "observed_outcome_low_origins": 103,
+      "paired_forecast_origins": 2615,
+      "paired_subject_macro_MAE_delta_delivery_minus_baseline": 0.23137,
+      "participants_with_lower_MAE_using_bolus": 2,
+      "recorded_bolus_addition": {
+        "pooled_low_label_recall_at_fixed_70": 0.446602,
+        "pooled_nonlow_false_positive_fraction_at_fixed_70": 0.007962,
+        "subject_macro_MAE_mg_dL": 14.346066
+      },
+      "status": "scored"
+    },
+    "15": {
+      "baseline": {
+        "pooled_low_label_recall_at_fixed_70": 0.436893,
+        "pooled_nonlow_false_positive_fraction_at_fixed_70": 0.007567,
+        "subject_macro_MAE_mg_dL": 14.10361
+      },
+      "eligible_participants": 6,
+      "observed_outcome_low_origins": 103,
+      "paired_forecast_origins": 2614,
+      "paired_subject_macro_MAE_delta_delivery_minus_baseline": 0.249224,
+      "participants_with_lower_MAE_using_bolus": 2,
+      "recorded_bolus_addition": {
+        "pooled_low_label_recall_at_fixed_70": 0.446602,
+        "pooled_nonlow_false_positive_fraction_at_fixed_70": 0.007965,
+        "subject_macro_MAE_mg_dL": 14.352834
+      },
+      "status": "scored"
+    }
+  },
+  "measurement": "minimum observed CGM mg/dL during artificial blackout, not blood glucose",
+  "primary": {
+    "30": {
+      "baseline": {
+        "pooled_low_label_recall_at_fixed_70": 0.506024,
+        "pooled_nonlow_false_positive_fraction_at_fixed_70": 0.007092,
+        "subject_macro_MAE_mg_dL": 10.74043
+      },
+      "eligible_participants": 6,
+      "observed_outcome_low_origins": 83,
+      "paired_forecast_origins": 2621,
+      "paired_subject_macro_MAE_delta_delivery_minus_baseline": 0.125971,
+      "participants_with_lower_MAE_using_bolus": 3,
+      "recorded_bolus_addition": {
+        "pooled_low_label_recall_at_fixed_70": 0.53012,
+        "pooled_nonlow_false_positive_fraction_at_fixed_70": 0.007486,
+        "subject_macro_MAE_mg_dL": 10.866401
+      },
+      "status": "scored"
+    },
+    "45": {
+      "baseline": {
+        "pooled_low_label_recall_at_fixed_70": 0.436893,
+        "pooled_nonlow_false_positive_fraction_at_fixed_70": 0.007564,
+        "subject_macro_MAE_mg_dL": 14.114696
+      },
+      "eligible_participants": 6,
+      "observed_outcome_low_origins": 103,
+      "paired_forecast_origins": 2615,
+      "paired_subject_macro_MAE_delta_delivery_minus_baseline": 0.160031,
+      "participants_with_lower_MAE_using_bolus": 2,
+      "recorded_bolus_addition": {
+        "pooled_low_label_recall_at_fixed_70": 0.446602,
+        "pooled_nonlow_false_positive_fraction_at_fixed_70": 0.007962,
+        "subject_macro_MAE_mg_dL": 14.274727
+      },
+      "status": "scored"
+    }
+  },
+  "pump_pattern_adults_before_window_quality_filter": 6,
+  "source": {
+    "archive_md5": "32bc15d68b37286bf669ddadd1cd3f95",
+    "doi": "https://doi.org/10.5281/zenodo.17361905",
+    "license": "CC BY 4.0",
+    "version": "1.0.4"
+  },
+  "status": "exploratory_offline_pump_bolus_augmentation_not_clinical_validation"
+}

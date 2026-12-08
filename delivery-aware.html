@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Delivery-aware state-space, adult retrospective replay, and native control benchmarks for simulation research.">
+<title>Delivery-aware evidence | Closed-Loop Physiological Control</title>
+<style>
+:root{color-scheme:dark;--bg:#0e1720;--panel:#162634;--ink:#edf5fc;--dim:#bfd0da;--mint:#7ee3d2;--edge:#3c5668;--warn:#ffd2ae}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}main{max-width:1030px;margin:auto;padding:28px clamp(15px,4vw,48px) 50px}
+h1{font-size:clamp(2rem,6vw,4rem);line-height:1.06;letter-spacing:-.04em;margin:.18em 0 .3em}h2{font-size:clamp(1.4rem,3.3vw,2.1rem);line-height:1.18}h3{font-size:1.02rem;margin:.2em 0}.tag{color:var(--mint);font-weight:650;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}
+a{color:var(--mint);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--warn);outline-offset:4px}p{color:var(--dim);margin:.4em 0 1em}
+.notice{border-left:3px solid var(--warn);background:#251f1c;color:#ffe0c5;padding:12px 14px;margin:20px 0;border-radius:4px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.actions a{padding:8px 12px;border:1px solid var(--edge);border-radius:7px;font-weight:650;text-decoration:none}.actions .primary{background:var(--mint);color:#102824;border-color:var(--mint)}
+section{margin:30px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.card{border:1px solid var(--edge);border-radius:10px;background:var(--panel);padding:14px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:8px 6px;text-align:left;border-bottom:1px solid var(--edge)}th{color:var(--mint)}
+footer{border-top:1px solid var(--edge);padding-top:14px;color:var(--dim);font-size:.9rem}code{overflow-wrap:anywhere}li{margin:.4em 0}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+</style></head><body><main>
+<a href="index.html">← Study overview</a>
+<header><div class="tag">Simulated and retrospective research</div><h1>Delivery-aware estimation: did it transfer?</h1>
+<p>Recorded input allowed the model to propagate delivery-driven states during gaps. It did not establish better warnings, adult-record transfer, or readiness for physiological MPC.</p>
+<div class="notice"><strong>Integration gate: not met.</strong> Research only. No dosing advice, device connection, or clinical safety claim. The three-arm 420-day physiological controller comparison was not run.</div>
+<div class="actions"><a class="primary" href="virtual-patients.html">Virtual patient explorer</a><a href="delivery-upgrade-reproducibility.zip">Upgrade source + evidence (ZIP)</a><a href="research-dossier.pdf">Original research dossier</a></div></header>
+
+<section><h2>01 / Virtual delivery ablation</h2>
+<div class="grid"><div class="card"><h3>117 virtual days</h3><p>39 completed replays. Profile-disjoint training, calibration and test. The C++17/Eigen model propagates seven latent states with a measured historical input in simulation.</p><a href="evidence/delivery_study/van_loan_audit.json">Van Loan quadrature and causal prefix checks</a></div>
+<div class="card"><h3>1 of 20 vs 9 of 20</h3><p>Warnings during deliberately aligned blackout stress, with confirmed simulated output versus without. Ordinary-loss false-alert rates differed (0.26 vs 1.20 per day), so this is not a claim at a common realized alert rate. Low-event coverage in adolescents was absent.</p><a href="evidence/delivery_study/virtual_ablation.json">Held-out gate, counts and subgroup denominators</a> · <a href="evidence/delivery_study/diagnostic_frontier.json">Shared-cap diagnostic</a>.</div></div>
+<p>Delivery is observed input, not known absorption or measured IOB. The model uses virtual body-mass normalization; it does not assume age alone determines pharmacokinetics. The earlier virtual child time below range is a subgroup observation, not a causal attribution or treatment benefit.</p></section>
+
+<section><h2>02 / Retrospective adult recordings</h2>
+<p>Six pump-pattern adults from <a href="https://zenodo.org/records/17361905">T1D-UOM v1.0.4</a>, with whole-participant holdout and artificially masked intervals that still have recorded targets. The input increment uses historic bolus events only; reliable basal delivery was not reconstructed. Only aggregates are shared.</p>
+<table><thead><tr><th scope="col">Artificial gap</th><th scope="col">Native CGM-only MAE</th><th scope="col">With bolus MAE</th></tr></thead><tbody><tr><td>30 min</td><td>12.87 mg/dL</td><td>13.22 mg/dL</td></tr><tr><td>45 min</td><td>15.71 mg/dL</td><td>16.15 mg/dL</td></tr></tbody></table>
+<p>The endpoint was the minimum <em>recorded</em> CGM within the masked window, not blood glucose inside a natural blackout. These records do not validate pediatric outcomes, compression-low labels, treatment changes, or clinical safety.</p>
+<a href="evidence/delivery_study/human_native_aggregate.json">Native adult aggregate</a> · <a href="evidence/delivery_study/human_aggregate.json">Simple feature benchmark</a>
+</section>
+
+<section><h2>03 / Native solver: accuracy and speed</h2>
+<div class="grid"><div class="card"><h3>26.15 µs median · 236.63 µs p99</h3><p>The tighter dimensionless Newton-polished solve matched the independent oracle on 36/36 cases, but failed the 100 µs p99 goal across 50,000 solve calls. The default controller was not changed.</p><a href="evidence/virtual_mpc/optimization_newton_audit.json">Strict solver timings</a> · <a href="evidence/virtual_mpc/optimization_newton_oracle.json">Oracle cases</a></div>
+<div class="card"><h3>The fast setting was not a pass</h3><p>A looser setting met both time percentiles but failed stringent parity. Ordinary C++ allocation hooks saw zero calls; this does not cover every allocator or constitute an Eigen no-allocation guarantee.</p><a href="evidence/virtual_mpc/optimization_audit.json">Fast-setting evidence</a></div></div>
+</section>
+
+<section><h2>04 / Virtual trace explorer</h2><p>Fifteen prerecorded upstream simulator traces cover adult, adolescent, and child virtual profiles, sensor bias, and masking. The 1.5× view scales one modeled uptake coefficient from initialization. Native shield states are demonstrated in separate dimensionless fixtures; they do not drive the physiological traces.</p><a href="virtual-patients.html">Open the virtual replay</a></section>
+<footer>Simulation and retrospective evidence only. No personal therapy or deployment claims. <a href="SHA256SUMS.txt">File checksums</a></footer>
+</main></body></html>

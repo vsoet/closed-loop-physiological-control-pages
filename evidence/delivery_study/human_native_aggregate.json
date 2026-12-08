@@ -1,0 +1,49 @@
+{
+  "calibration": "native dynamics fixed; fixed ridge readout fitted by leave-one-participant-out; no calibration or intervention on held-out participants",
+  "features": "six native state features per arm from strictly prior CGM and, for one arm only, historical pump bolus; no basal reconstruction",
+  "horizons": {
+    "30": {
+      "baseline": {
+        "pooled_low_label_recall_at_fixed_70": 0.481928,
+        "pooled_nonlow_false_positive_fraction_at_fixed_70": 0.00788,
+        "subject_macro_MAE_mg_dL": 12.867663
+      },
+      "eligible_participants": 6,
+      "observed_outcome_low_origins": 83,
+      "paired_forecast_origins": 2621,
+      "paired_subject_macro_MAE_delta_delivery_minus_baseline": 0.35121,
+      "participants_with_lower_MAE_using_bolus": 1,
+      "recorded_bolus_addition": {
+        "pooled_low_label_recall_at_fixed_70": 0.46988,
+        "pooled_nonlow_false_positive_fraction_at_fixed_70": 0.008274,
+        "subject_macro_MAE_mg_dL": 13.218873
+      },
+      "status": "scored"
+    },
+    "45": {
+      "baseline": {
+        "pooled_low_label_recall_at_fixed_70": 0.368932,
+        "pooled_nonlow_false_positive_fraction_at_fixed_70": 0.008758,
+        "subject_macro_MAE_mg_dL": 15.712829
+      },
+      "eligible_participants": 6,
+      "observed_outcome_low_origins": 103,
+      "paired_forecast_origins": 2615,
+      "paired_subject_macro_MAE_delta_delivery_minus_baseline": 0.44052,
+      "participants_with_lower_MAE_using_bolus": 1,
+      "recorded_bolus_addition": {
+        "pooled_low_label_recall_at_fixed_70": 0.359223,
+        "pooled_nonlow_false_positive_fraction_at_fixed_70": 0.00836,
+        "subject_macro_MAE_mg_dL": 16.153349
+      },
+      "status": "scored"
+    }
+  },
+  "known_target": "minimum observed CGM mg/dL in the artificial blackout",
+  "source": {
+    "archive_md5": "32bc15d68b37286bf669ddadd1cd3f95",
+    "doi": "https://doi.org/10.5281/zenodo.17361905",
+    "license": "CC BY 4.0"
+  },
+  "study": "exploratory_native_bolus_only_adult_replay"
+}
