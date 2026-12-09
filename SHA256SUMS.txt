@@ -44,4 +44,4 @@ c88f373b4131deb302223c6373c424b96a81390b73a0c8846afb409d6c7accf6  ./evidence/war
 be68f711f68f88d4f8de6e570199f8e5ca2c2a35213e8cf76fe8ed223d7d2cbd  ./three-arm.html
 3ebc663eac8649702c5fb02f06c71b6dbf644dc29b4d822f206b22852c69afc1  ./virtual-patients.html
 745e2b372c6df3674300e195d38d725d0aaccd97162f0d5d16b2fd4d59f5f93b  ./virtual-three-arm-study.zip
-ca0028cdceb9ee29d6ad0564f0836ae929a9d8f11c709387da57babca5e64dca  ./warning-followups.html
+d40da6ffe6eb8ace730bb63cdcc7246f60e3e1ce578e1b45701f6046f075f3c4  ./warning-followups.html
